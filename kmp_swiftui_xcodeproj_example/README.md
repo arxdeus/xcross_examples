@@ -11,6 +11,8 @@ The Xcode project keeps the shape of the original app: it references sources and
 
 ## Build
 
+Gradle configures the Android modules too, so an Android SDK (`ANDROID_HOME`) is needed even for iOS builds.
+
 ```sh
 xcross compose setup
 xcross compose build --bundle-id com.example.kmp.ios
