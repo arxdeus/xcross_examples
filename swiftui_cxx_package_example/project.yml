@@ -1,0 +1,40 @@
+# Generated into SwiftUICxx.xcodeproj with XcodeGen (`xcodegen generate`).
+name: SwiftUICxx
+options:
+  bundleIdPrefix: com.example
+packages:
+  Lib:
+    path: Lib
+targets:
+  SwiftUICxx:
+    type: application
+    scheme: {}
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources: [App]
+    dependencies:
+      - package: Lib
+        product: Greeting
+      - target: Report
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.swiftuicxx
+        SWIFT_VERSION: "6.0"
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        SWIFT_OBJC_INTEROP_MODE: objcxx
+  Report:
+    type: extensionkit-extension
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources: [Report]
+    info:
+      path: Report/Info.plist
+      properties:
+        EXAppExtensionAttributes:
+          EXExtensionPointIdentifier: com.apple.deviceactivityui.report-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.swiftuicxx.report
+        SWIFT_VERSION: "5.0"
