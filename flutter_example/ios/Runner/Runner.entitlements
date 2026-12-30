@@ -10,7 +10,7 @@
 	</array>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.example.workspaceApp</string>
+		<string>group.dev.xcross.firebaseExample</string>
 	</array>
 </dict>
 </plist>

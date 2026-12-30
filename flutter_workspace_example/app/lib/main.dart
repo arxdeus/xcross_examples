@@ -1,40 +1,27 @@
-import 'package:asset_catalog_plugin/asset_catalog_plugin.dart';
 import 'package:flutter/material.dart';
 import 'package:podspec_plugin/podspec_plugin.dart';
 
-void main() => runApp(const MaterialApp(home: HomePage()));
+void main() => runApp(const App());
 
-class HomePage extends StatefulWidget {
-  const HomePage({super.key});
+class App extends StatefulWidget {
+  const App({super.key});
 
   @override
-  State<HomePage> createState() => _HomePageState();
+  State<App> createState() => _AppState();
 }
 
-class _HomePageState extends State<HomePage> {
-  final _results = Future.wait([
-    _describe('asset catalog in plugin', hasBeaconImage),
-    _describe('podspec-only plugin', podspecPluginName),
-  ]);
-
-  static Future<String> _describe(
-    String label,
-    Future<Object?> Function() call,
-  ) async {
-    try {
-      return '$label: ${await call()}';
-    } catch (error) {
-      return '$label failed: $error';
-    }
-  }
+class _AppState extends State<App> {
+  final _name = podspecPluginName();
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    body: Center(
-      child: FutureBuilder(
-        future: _results,
-        builder: (context, snapshot) =>
-            Text(snapshot.data?.join('\n') ?? 'loading'),
+  Widget build(BuildContext context) => MaterialApp(
+    home: Scaffold(
+      body: Center(
+        child: FutureBuilder(
+          future: _name,
+          builder: (context, snapshot) =>
+              Text('Plugin: ${snapshot.error ?? snapshot.data ?? 'loading'}'),
+        ),
       ),
     ),
   );

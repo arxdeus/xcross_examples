@@ -6,5 +6,4 @@ environment:
 
 workspace:
   - app
-  - packages/asset_catalog_plugin
   - packages/podspec_plugin

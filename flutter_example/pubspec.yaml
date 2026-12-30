@@ -75,6 +75,10 @@ dependencies:
   # fixes, iOS floor 16.0) from https://github.com/stonemaster/xcross-test2.
   flutter_chrome_cast:
     path: packages/flutter_chrome_cast
+  asset_catalog_plugin:
+    path: packages/asset_catalog_plugin
+  # Resolves swift-log through SVGKit and CocoaLumberjack (arxdeus/xcross#162).
+  cupertino_native_better: 2.26.1
   flutter_better_auth: ^0.6.5
   window_manager: ^0.5.1
   passkeys: ^2.23.1
