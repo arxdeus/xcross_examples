@@ -20,3 +20,5 @@ Compose Multiplatform UI shown by an existing SwiftUI app. The Gradle module and
 xcross compose setup
 xcross compose build
 ```
+
+xcross builds Compose on x64 Linux, x64 Windows and macOS. ARM64 Linux and Windows have no Kotlin/Native compiler. JDK 21 or newer is required.
