@@ -1,0 +1,21 @@
+name: workspace_app
+description: Pub workspace member with native iOS features.
+publish_to: 'none'
+version: 1.0.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  asset_catalog_plugin:
+    path: ../packages/asset_catalog_plugin
+  podspec_plugin:
+    path: ../packages/podspec_plugin
+  # Resolves swift-log through SVGKit and CocoaLumberjack (arxdeus/xcross#162).
+  cupertino_native_better: 2.26.1
+
+flutter:
+  uses-material-design: true

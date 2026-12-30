@@ -1,0 +1,19 @@
+name: asset_catalog_plugin
+description: SwiftPM plugin with an asset catalog in its resources.
+version: 0.0.1
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.13.0
+  flutter: '>=3.44.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: AssetCatalogPlugin

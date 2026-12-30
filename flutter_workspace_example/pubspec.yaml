@@ -1,0 +1,10 @@
+name: flutter_workspace_example
+publish_to: 'none'
+
+environment:
+  sdk: ^3.13.0
+
+workspace:
+  - app
+  - packages/asset_catalog_plugin
+  - packages/podspec_plugin
