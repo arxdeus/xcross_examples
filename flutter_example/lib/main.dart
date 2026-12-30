@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_example/src/firebase_page.dart';
+import 'package:flutter_example/src/plugin_assets_page.dart';
 import 'package:flutter_example/src/rust/api/simple.dart' as rust;
 import 'package:flutter_example/src/rust/frb_generated.dart';
 import 'package:flutter_example/src/rust_counter_page.dart';
@@ -78,6 +79,12 @@ class _UnifiedHomePageState extends State<UnifiedHomePage> {
         subtitle: 'Basic counter with the merged native-assets dependencies',
         icon: Icons.add_circle_outline,
         page: DartCounterPage(),
+      ),
+      const _Feature(
+        title: 'Plugin assets',
+        subtitle: 'Image from an asset catalog inside a Swift package',
+        icon: Icons.image,
+        page: PluginAssetsPage(),
       ),
     ];
 

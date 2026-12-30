@@ -1,0 +1,17 @@
+name: workspace_app
+description: Pub workspace member with a local plugin.
+publish_to: 'none'
+version: 1.0.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  podspec_plugin:
+    path: ../packages/podspec_plugin
+
+flutter:
+  uses-material-design: true
