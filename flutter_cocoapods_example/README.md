@@ -24,3 +24,5 @@ FIRESTORE_FROM_SOURCE=1 xcross flutter build   # Firestore, gRPC and BoringSSL f
 ```
 
 Delete `ios/Pods` and `ios/Podfile.lock` when switching between the two.
+
+The source build needs a clang that can read the SDK's `arm_neon.h` (LLVM 20 cannot read the one from Xcode 27, the clang in Swift 6.4 can) and, on Windows, `bash` on `PATH` for the pods' setup scripts.
