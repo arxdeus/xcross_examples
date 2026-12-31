@@ -4,7 +4,9 @@ import PackageDescription
 let package = Package(
     name: "Lib",
     platforms: [.iOS(.v17)],
-    products: [.library(name: "Greeting", targets: ["Greeting"])],
+    // SwiftPM before 6.3 (Xcode 26.3 and older) links a static library from an
+    // .xcframework only if the product lists it.
+    products: [.library(name: "Greeting", targets: ["Greeting", "Vendored"])],
     targets: [
         // A C++ target with its own module map, as prebuilt engines ship (Hermes, Yoga).
         .target(name: "Engine"),
